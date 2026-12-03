@@ -130,7 +130,7 @@ pub enum InfixOp {
     Mod,
     #[display("%=")]
     ModAssign,
-    #[display("&&")]
+    #[display("&")]
     BitAnd,
     #[display("&&=")]
     BitAndAssign,
